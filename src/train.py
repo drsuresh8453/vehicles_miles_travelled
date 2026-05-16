@@ -157,7 +157,7 @@ def train_models(X_train, X_test, y_train, y_test, cat_features=None):
         print("\nTraining LightGBM...")
         lgbm = lgb.LGBMRegressor(
             n_estimators=300,
-            max_depth=6,
+            max_depth=8,
             learning_rate=0.08,
             num_leaves=50,
             subsample=0.8,
